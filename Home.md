@@ -2,19 +2,19 @@
 
 ### daily scrum 1
 
-### prema /br
-### -add log /br
-### -view log /br
-### -delete log /br
-### -view daily /br
-### -view weekly /br
-### -view mountly /br /br
-### Gabrielle /br
-### -add stok /br
-### -view stok /br
-### -add cp /br
-### -view cp /br
-### -delete cp /br
-### raka /br
-### -Login /br
-### -Ganti pass /br
+### prema 
+### -add log 
+### -view log 
+### -delete log 
+### -view daily 
+### -view weekly 
+### -view mountly 
+### Gabrielle 
+### -add stok 
+### -view stok
+### -add cp 
+### -view cp
+### -delete cp 
+### raka 
+### -Login
+### -Ganti pass
